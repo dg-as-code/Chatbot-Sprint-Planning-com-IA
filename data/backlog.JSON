@@ -1,0 +1,16 @@
+[
+  {
+    "titulo": "Login do usuário",
+    "descricao": "Como usuário, quero fazer login para acessar minhas informações.",
+    "valor_negocio": 8,
+    "esforco": 3,
+    "risco": 2
+  },
+  {
+    "titulo": "Recuperação de senha",
+    "descricao": "Como usuário, quero recuperar minha senha para acessar o sistema.",
+    "valor_negocio": 7,
+    "esforco": 2,
+    "risco": 3
+  }
+]
